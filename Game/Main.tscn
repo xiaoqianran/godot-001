@@ -1,0 +1,22 @@
+[gd_scene format=4 uid="uid://dxh0gcidascxg"]
+
+[ext_resource type="Texture2D" uid="uid://l7n3r7hgbdsn" path="res://Asset/Level/Background_Grass.png" id="1_wd0a0"]
+[ext_resource type="PackedScene" uid="uid://cv0wplxbj4r5k" path="res://Game/Scene/player.tscn" id="2_lv82p"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lv82p"]
+texture = ExtResource("1_wd0a0")
+texture_region_size = Vector2i(256, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_w1egk"]
+tile_size = Vector2i(256, 256)
+sources/0 = SubResource("TileSetAtlasSource_lv82p")
+
+[node name="Node2D" type="Node2D" unique_id=1484265067]
+
+[node name="TileMapLayer_Background" type="TileMapLayer" parent="." unique_id=75927988]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAAAAAAAAAABAAMAAAAAAAAAAAACAAAAAAAAAAAAAAACAAEAAAAAAAAAAAACAAIAAAAAAAAAAAACAAMAAAAAAAAAAAADAAAAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAADAAMAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_w1egk")
+
+[node name="Player" parent="." unique_id=1254811020 instance=ExtResource("2_lv82p")]
+position = Vector2(622, 551)
